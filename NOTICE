@@ -1,0 +1,14 @@
+OutlineSecure Android
+Copyright 2026 OutlineSecure Contributors
+
+This project is an independent, native Android VPN client compatible with
+the Outline protocol and built upon open-source Outline components.
+
+This product includes or links against software developed by:
+- Outline Foundation / Jigsaw LLC (https://github.com/OutlineFoundation/outline-apps
+  and https://github.com/Jigsaw-Code/outline-sdk), licensed under the Apache License 2.0.
+- ZXing ("Zebra Crossing"), licensed under the Apache License 2.0.
+- AndroidX / Jetpack libraries, licensed under the Apache License 2.0.
+
+"Outline" is a trademark of its respective owners. OutlineSecure is not
+officially affiliated with or endorsed by Google or the Outline Foundation.

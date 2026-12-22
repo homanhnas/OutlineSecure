@@ -1,0 +1,4 @@
+-keep class com.outlinesecure.nativeengine.** { *; }
+-keep interface com.outlinesecure.nativeengine.** { *; }
+-keep class go.** { *; }
+-keep interface go.** { *; }
