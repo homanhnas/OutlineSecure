@@ -50,6 +50,7 @@ cd "${GO_DIR}"
 
 echo "[OutlineSecure Engine] Resolving Go module dependencies..."
 go mod tidy
+go get golang.org/x/mobile/bind@latest
 
 echo "[OutlineSecure Engine] Compiling Android AAR (arm64, arm, amd64)..."
 gomobile bind \
