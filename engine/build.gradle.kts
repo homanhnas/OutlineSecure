@@ -24,7 +24,7 @@ android {
 }
 
 dependencies {
-    implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.aar"))))
+    implementation(project(":engine:aar"))
     implementation(libs.kotlinx.coroutines.core)
     implementation(libs.androidx.annotation)
 
