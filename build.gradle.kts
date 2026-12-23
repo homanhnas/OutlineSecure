@@ -12,6 +12,7 @@ detekt {
     buildUponDefaultConfig = true
     allRules = false
     parallel = true
+    config.setFrom(files("config/detekt/detekt.yml"))
     source.setFrom(
         files(
             "app/src/main/kotlin",
