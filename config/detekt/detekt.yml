@@ -1,0 +1,31 @@
+complexity:
+  ComplexCondition:
+    threshold: 6
+  CyclomaticComplexMethod:
+    threshold: 45
+  LongMethod:
+    threshold: 300
+  LongParameterList:
+    functionThreshold: 10
+    constructorThreshold: 12
+  TooManyFunctions:
+    thresholdInClasses: 20
+
+exceptions:
+  TooGenericExceptionCaught:
+    active: false
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated:
+      - 'Composable'
+
+style:
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    maxLineLength: 200
+  ReturnCount:
+    max: 10
+  UseCheckOrError:
+    active: false
